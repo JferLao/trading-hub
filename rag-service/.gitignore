@@ -1,0 +1,68 @@
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment (保留 .env.example 作为模板)
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# RAG / ML
+eval_dataset.jsonl
+*.pkl
+*.joblib
+*.h5
+.cache/
+transformers_cache/
+sentence_transformers_cache/
+*.bin
+*.safetensors
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+
+# Type check / Linter
+.mypy_cache/
+.ruff_cache/
+
+# 密钥 / 证书
+*.pem
+*.key
+*.crt
+
+# OS
+.DS_Store
+Thumbs.db

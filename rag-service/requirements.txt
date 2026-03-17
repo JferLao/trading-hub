@@ -1,0 +1,58 @@
+# ── Web 框架 ──────────────────────────────────────────────
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12        # 文件上传支持
+
+# ── 配置管理 ──────────────────────────────────────────────
+pydantic==2.11.7
+pydantic-settings==2.9.1
+python-dotenv==1.0.1
+
+# ── 数据库（元数据） ─────────────────────────────────────
+sqlalchemy==2.0.36
+alembic==1.14.0
+pg8000==1.31.2                  # 纯 Python PostgreSQL 驱动，无需编译
+
+# ── 对象存储 ──────────────────────────────────────────────
+minio==7.2.11
+
+# ── 向量数据库 ────────────────────────────────────────────
+qdrant-client==1.16.2
+
+# ── 全文检索（BM25） ──────────────────────────────────────
+opensearch-py==2.7.1
+
+# ── 文档解析 ──────────────────────────────────────────────
+pdfplumber==0.11.4              # PDF（表格感知，基于 pdfminer.six）
+pypdf==5.1.0                    # PDF（pdfplumber 的备用/兼容依赖）
+python-docx==1.1.2              # Word .docx
+openpyxl==3.1.5                 # Excel .xlsx
+xlrd==2.0.1                     # Excel .xls（旧版）
+python-pptx==1.0.2              # PowerPoint .pptx
+striprtf==0.0.26                # RTF 纯文本提取
+trafilatura==2.0.0              # HTML/URL 正文提取
+
+# ── 分块 ──────────────────────────────────────────────────
+llama-index-core==0.12.52.post1  # SentenceSplitter（段落→句子→字符三级降级）
+tiktoken==0.12.0                 # BPE token 精确计数（cl100k_base，与 OpenAI 一致）
+
+# ── LLM 客户端 ────────────────────────────────────────────
+openai==1.109.1                 # 兼容 OpenAI / DeepSeek / Qwen（openai 协议）
+
+# ── HTTP 客户端 ───────────────────────────────────────────
+httpx==0.28.1
+
+# ── 工具库 ────────────────────────────────────────────────
+loguru==0.7.3
+tenacity==9.0.0
+python-jose[cryptography]==3.5.0  # JWT 验证
+
+# ── GraphRAG · 图数据库 ───────────────────────────────────
+neo4j==5.27.0                   # Neo4j 官方 Python 驱动（Bolt 协议）
+
+# ── GraphRAG · 社区检测 ───────────────────────────────────
+python-igraph==1.0.0            # igraph C 库的 Python 绑定（leidenalg 依赖）
+leidenalg==0.11.0               # Leiden 社区检测算法（需要 python-igraph）
+
+# ── 任务队列（GraphRAG 异步抽取） ─────────────────────────
+celery[redis]==5.4.0            # 异步任务队列（broker/backend 均使用 Redis）

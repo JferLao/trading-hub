@@ -1,0 +1,84 @@
+# Dependencies
+node_modules/
+.next/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment (保留 .env.example 作为模板)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Flask
+instance/
+
+# Celery
+celerybeat-schedule
+celerybeat.pid
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# AI / Editor
+.claude/
+.cursor/
+
+# Logs
+*.log
+logs/
+
+# ML
+ml/data/raw/
+ml/data/processed/
+ml/models/
+ml/notebooks/.ipynb_checkpoints/
+*.h5
+*.pkl
+*.joblib
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+
+# Type check / Linter
+.mypy_cache/
+.ruff_cache/
+
+# Frontend
+frontend/.turbo/
+
+# RAG service
+rag-service/eval_dataset.jsonl
+
+# 密钥 / 证书（自定义部署用，勿提交）
+*.pem
+*.key
+*.crt
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+{
+  "env": {
+    "ANTHROPIC_AUTH_TOKEN": "sk-OA5PBHiShRZmQPxyt2pkyzCkCyPV5wEZdRkqjPojVHkLiV3o",
+    "ANTHROPIC_BASE_URL": "https://cc1.zhihuiapi.top",
+    "CLAUDE_CODE_DISABLE_NONESSENTIAL_TRAFFIC": 1,
+    "API_TIMEOUT_MS": 600000
+  },
+  "permissions": {
+    "allow": [],
+    "deny": []
+  }
+}
